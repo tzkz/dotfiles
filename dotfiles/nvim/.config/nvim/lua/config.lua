@@ -1,3 +1,5 @@
+vim.g.have_nerd_font = true
+
 -- Keybind to open file explorer
 vim.keymap.set('n', '<leader>pv', vim.cmd.Ex)
 
